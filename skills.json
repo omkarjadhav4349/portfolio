@@ -1,0 +1,7 @@
+{
+  "Frontend": ["React", "TypeScript", "JavaScript", "HTML5", "CSS", "SCSS", "Redux Toolkit", "React Router", "Fluent UI", "Material UI", "Bootstrap", "Responsive design", "Web accessibility", "Frontend performance", "Charts and maps"],
+  "Mobile": ["React Native", "Expo", "Expo Router", "React Navigation", "React Native Paper", "AsyncStorage", "SecureStore"],
+  "Enterprise and APIs": ["Dynamics 365", "Power Platform", "Power Apps Component Framework", "REST APIs", "OData", "FetchXML", "Firebase"],
+  "Applied AI and backend": ["Gemini API", "Retrieval-augmented generation", "Pinecone", "Node.js fundamentals", "Express for personal projects"],
+  "Engineering tools": ["Git", "GitHub", "GitHub Actions", "Azure DevOps", "CI/CD", "Vite", "System design fundamentals"]
+}

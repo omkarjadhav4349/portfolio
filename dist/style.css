@@ -1,0 +1,61 @@
+:root{color-scheme:dark;--bg:#171916;--panel:#20231e;--ink:#f4f4ea;--muted:#bfc4b7;--accent:#d9fc80;--line:#383e34;font-family:Inter,system-ui,sans-serif;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{width:min(1120px,calc(100% - 3rem));margin-inline:auto}
+a{color:inherit;text-underline-offset:.25em}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+header{border-bottom:1px solid var(--line)}
+.nav,nav,.social{display:flex;align-items:center;gap:clamp(.8rem,3vw,2rem)}
+.nav{justify-content:space-between;min-height:72px}
+nav a,.wordmark{text-decoration:none}
+.wordmark{font-size:1.35rem;font-weight:800;letter-spacing:-.05em}
+.wordmark span,.label,em{color:var(--accent)}
+.hero{padding:clamp(4rem,10vw,8rem) 0 clamp(4rem,8vw,6rem)}
+.label{font-size:.9rem;font-weight:650;letter-spacing:.06em}
+h1,h2,h3{line-height:1.04;letter-spacing:-.055em;margin:0}
+h1{font-size:clamp(2.3rem,7.7vw,6.5rem);font-weight:750}
+h2{font-size:clamp(2rem,5vw,3.4rem)}
+h3{font-size:2rem}
+em{font-style:normal}
+p{color:var(--muted);max-width:58ch}
+.hero p:not(.label){font-size:clamp(1rem,2vw,1.25rem);max-width:43ch;margin:1.5rem 0}
+.button{display:inline-block;padding:.7rem 1.1rem;background:var(--accent);color:#202514;text-decoration:none;border-radius:.5rem;font-weight:700}
+.button:hover{background:#efffc8;color:#202514}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:1.3rem;margin-top:1.6rem}
+.card{border:1px solid var(--line);border-radius:1rem;overflow:hidden;background:var(--panel);display:flex;flex-direction:column}
+.art{display:grid;place-items:center;min-height:clamp(10rem,24vw,17rem);background:radial-gradient(ellipse at 35% 10%,var(--glow),transparent 75%), repeating-linear-gradient(135deg,transparent 0 23px,#ffffff13 24px 25px),var(--art)}
+.violet{--glow:#69569d;--art:#29233a;--stamp:#dfd3ff}
+.green{--glow:#526a3d;--art:#253022;--stamp:#dcfca4}
+.mark{display:grid;place-items:center;width:1.85em;height:1.55em;font-size:clamp(2.5rem,7vw,4.8rem);letter-spacing:-.09em;font-weight:850;border-radius:.25em;color:var(--stamp);border:1px solid currentColor;background:#141611bb;transform:rotate(-8deg);box-shadow:12px 14px 0 #10110e55}
+.art img{width:100%;height:100%;max-height:20rem;object-fit:cover;display:block}
+.card-content{padding:clamp(1rem,3vw,2rem);display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.category{font-size:.9rem;margin:0 0 .65rem}
+.card a{font-weight:650;color:var(--accent);margin-top:auto}
+.detail{border-top:1px solid var(--line);margin-top:clamp(3rem,8vw,6rem);padding-top:2rem;display:grid;grid-template-columns:1fr 1.35fr;gap:1.3rem}
+.detail p{margin-top:0}
+.skills{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0}
+.skills li{border:1px solid var(--line);padding:.3rem .7rem;border-radius:2rem}
+.email{font-size:clamp(1rem,3vw,1.35rem);color:var(--accent);overflow-wrap:anywhere}
+.social{margin-top:1rem}
+footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:1.5rem 0;color:var(--muted)}
+@media(max-width:600px){.wrap{width:calc(100% - 2rem)}.detail{grid-template-columns:1fr}nav{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:8% 0 12% 45%;z-index:-1;background:radial-gradient(ellipse,#62763944,transparent 68%);pointer-events:none}
+.chapter{margin-top:clamp(3rem,8vw,6rem)}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem;margin-top:1.6rem}
+.skill-grid article,.experience article{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.25rem}
+.skill-grid h3,.experience h3{font-size:1.35rem;letter-spacing:-.03em;line-height:1.25}
+.skills{margin-bottom:0}
+.skills li{font-size:.9rem}
+.experience{display:grid;gap:1rem}
+.experience p{margin:.55rem 0 0}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .card,.card .mark,.button{transition:transform .35s cubic-bezier(.2,.75,.2,1),border-color .35s}
+  .card:hover,.card:focus-within{transform:translateY(-6px);border-color:var(--accent)}
+  .card:hover .mark,.card:focus-within .mark{transform:rotate(0) scale(1.12)}
+  .button:hover{transform:translateY(-2px)}
+}
+@media(max-width:380px){.nav{gap:.5rem}nav{gap:.55rem}}

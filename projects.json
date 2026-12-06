@@ -1,0 +1,38 @@
+[
+  {
+    "name": "JugaadDocs",
+    "category": "PDF & document tools",
+    "description": "Everyday PDF and document tools you can use straight from your browser.",
+    "url": "https://jugaaddocs.xyz/",
+    "mark": "JD",
+    "tone": "violet",
+    "published": true
+  },
+  {
+    "name": "CardCost",
+    "category": "Credit card comparison",
+    "description": "Compare Indian credit card fees and benefits, and find official application links.",
+    "url": "https://cardcost.in/",
+    "mark": "CC",
+    "tone": "green",
+    "published": true
+  },
+  {
+    "name": "Expense Tracker",
+    "category": "React Native app",
+    "description": "Track expenses and income, review monthly summaries, and export reports. Includes a Gemini-powered assistant alongside local rules.",
+    "mark": "ET",
+    "tone": "green",
+    "published": true,
+    "section": "other"
+  },
+  {
+    "name": "RAG React App",
+    "category": "Applied AI",
+    "description": "Upload a PDF and ask questions grounded in its contents. Built with React, Express, Gemini, and Pinecone.",
+    "mark": "AI",
+    "tone": "violet",
+    "published": true,
+    "section": "other"
+  }
+]
