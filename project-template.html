@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} — Omkar Jadhav</title>
+<meta name="description" content="{{metaDescription}}">
+<meta name="theme-color" content="{{bg}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}} — Omkar Jadhav">
+<meta property="og:description" content="{{metaDescription}}">
+<meta property="og:url" content="{{canonical}}">
+{{ogImage}}
+<link rel="stylesheet" href="../../style.css">
+<style>
+{{themeCss}}
+</style>
+</head>
+<body class="project-page">
+<header><div class="wrap nav"><a class="wordmark" href="../../#home">Omkar<span>.</span></a><nav aria-label="Main navigation"><a href="../../#work">Work</a><a href="../../#skills">Skills</a><a href="../../#contact">Contact</a></nav></div></header>
+<main class="wrap">
+<p class="crumb"><a href="../../#work">&larr; All work</a></p>
+<section class="project-hero" aria-labelledby="project-title">
+<p class="label">{{category}}</p>
+<h1 id="project-title">{{name}}</h1>
+<p class="tagline">{{tagline}}</p>
+<div class="actions">{{actions}}</div>
+{{themeSwitch}}
+</section>
+<section class="gallery-wrap" aria-label="Screenshots">{{gallery}}</section>
+<section class="detail" aria-labelledby="about-title"><h2 id="about-title">About</h2><div><p>{{about}}</p><ul class="skills">{{tags}}</ul></div></section>
+<section class="detail" aria-labelledby="highlights-title"><h2 id="highlights-title">Highlights</h2><ul class="highlights">{{highlights}}</ul></section>
+<section class="chapter" aria-labelledby="more-title"><h2 id="more-title">More from the founder</h2><div class="more">
+{{more}}
+</div></section>
+</main>
+<footer class="wrap">Omkar Jadhav · Frontend Engineer</footer>
+<script src="../../gallery.js" defer></script>
+</body></html>

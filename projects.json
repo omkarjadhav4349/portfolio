@@ -1,20 +1,138 @@
 [
   {
+    "id": "jugaaddocs",
+    "slug": "jugaaddocs",
     "name": "JugaadDocs",
     "category": "PDF & document tools",
+    "tagline": "Private photo, PDF and application-file tools that run in your browser.",
     "description": "Everyday PDF and document tools you can use straight from your browser.",
+    "about": "JugaadDocs helps people get application files right the first time: resize a photo or signature to an exact KB limit, compress or merge PDFs, convert images and calculate age on a cut-off date. Everything runs on the device, so sensitive files such as ID cards and marksheets are never uploaded, and no account is needed.",
+    "highlights": [
+      "Form file checker that tests a photo, signature or PDF against a form's published limits",
+      "Photo, signature and PDF tools that process files locally in the browser",
+      "Verified exam notices with source links and file limits",
+      "Offline-ready photo resizer, QR code generator and age calculator"
+    ],
+    "tags": ["Privacy-first", "PDF tools", "Image processing", "Offline tools"],
     "url": "https://jugaaddocs.xyz/",
+    "founderUrl": "https://jugaaddocs.xyz/founder",
     "mark": "JD",
     "tone": "violet",
+    "theme": {
+      "bg": "#11101f", "panel": "#1b1932", "ink": "#f3f2ff", "muted": "#bdbad9",
+      "accent": "#9a94ff", "onAccent": "#14122b", "line": "#34315a",
+      "glow": "#635bff", "art": "#221f45"
+    },
+    "themes": {
+      "naruto": {
+        "bg": "#17110a", "panel": "#241a0f", "ink": "#fff3e2", "muted": "#d3bfa5",
+        "accent": "#ff9a2e", "onAccent": "#2a1500", "line": "#4a3620",
+        "glow": "#e0701a", "art": "#33220f"
+      },
+      "one-piece": {
+        "bg": "#0a1626", "panel": "#11233b", "ink": "#eef5ff", "muted": "#aebfd6",
+        "accent": "#ffcf4a", "onAccent": "#2b1f00", "line": "#25405f",
+        "glow": "#d8343c", "art": "#12304f"
+      }
+    },
+    "shots": [
+      { "name": "home", "path": "/", "alt": "JugaadDocs home page with private photo and PDF tools" },
+      { "name": "photo-resizer", "path": "/photo-resizer", "alt": "JugaadDocs photo and signature resizer" },
+      { "name": "form-file-checker", "path": "/form-file-checker", "alt": "JugaadDocs form file checker" }
+    ],
+    "images": [],
     "published": true
   },
   {
+    "id": "cardcost",
+    "slug": "cardcost",
     "name": "CardCost",
     "category": "Credit card comparison",
+    "tagline": "Know the real cost of every card swipe before you pay.",
     "description": "Compare Indian credit card fees and benefits, and find official application links.",
+    "about": "CardCost is an independent directory and calculator set for Indian credit cards. It lists fees, rewards, forex markup and lounge access side by side, works out the GST-inclusive cost of a payment, and links to each issuer's own page. There are no sponsored rankings and no applications are taken on the site.",
+    "highlights": [
+      "Directory of 180+ cards from 24 issuers, each with a verification date",
+      "Side-by-side comparison of up to four cards",
+      "Eleven calculators, including transaction cost, forex, EMI and rewards",
+      "Credit card and bank news feed"
+    ],
+    "tags": ["Credit cards", "Calculators", "Comparison", "India"],
     "url": "https://cardcost.in/",
+    "founderUrl": "https://cardcost.in/founder",
     "mark": "CC",
     "tone": "green",
+    "theme": {
+      "bg": "#080a09", "panel": "#111714", "ink": "#edf5ef", "muted": "#a6b5ab",
+      "accent": "#4ade80", "onAccent": "#04200f", "line": "#202b25",
+      "glow": "#1f7a45", "art": "#0f1d15"
+    },
+    "shots": [
+      { "name": "home", "path": "/", "alt": "CardCost home page: every swipe has a cost" },
+      { "name": "compare", "path": "/compare-cards", "alt": "CardCost side-by-side card comparison" },
+      { "name": "transaction-cost", "path": "/transaction-cost-calculator", "alt": "CardCost transaction cost calculator" }
+    ],
+    "images": [],
+    "published": true
+  },
+  {
+    "id": "bharatdesk",
+    "slug": "bharatdesk",
+    "name": "BharatDesk",
+    "category": "Government schemes guide",
+    "tagline": "Schemes, scholarships and exams you can actually apply for.",
+    "description": "A free guide to Indian government schemes, scholarships, exams and citizen services, with eligibility checks and official apply links.",
+    "about": "BharatDesk collects more than 200 central and state schemes, scholarships, exams and citizen services in one searchable guide that covers all 36 states and union territories. An eligibility checker narrows the list, each entry points to the official site to apply, and nothing is stored on the visitor's device. The registry is also published as open JSON.",
+    "highlights": [
+      "Eligibility checker, calendar and document checklist",
+      "Browse by state across all 36 states and UTs",
+      "Official apply links; independent of any government website",
+      "No login and nothing stored on the device"
+    ],
+    "tags": ["Government schemes", "Scholarships", "Exams", "Open data"],
+    "url": "https://bharatdesk.omprime4349.workers.dev/",
+    "mark": "BD",
+    "theme": {
+      "bg": "#0c1424", "panel": "#14213d", "ink": "#f2f5fb", "muted": "#aab6cd",
+      "accent": "#fca311", "onAccent": "#2a1a00", "line": "#2a3a5e",
+      "glow": "#2c4a8a", "art": "#172a4f"
+    },
+    "shots": [
+      { "name": "home", "path": "/", "alt": "BharatDesk home page listing schemes, scholarships and exams" },
+      { "name": "eligibility", "path": "/eligibility", "alt": "BharatDesk eligibility checker" },
+      { "name": "schemes", "path": "/schemes", "alt": "BharatDesk government schemes directory" }
+    ],
+    "images": [],
+    "published": true
+  },
+  {
+    "id": "paisapatang",
+    "slug": "paisapatang",
+    "name": "PaisaPatang",
+    "category": "Money calculators",
+    "tagline": "Free calculators for tax, salary, loans and investing.",
+    "description": "32 free calculators for Indian income tax, salary, EMI, SIP, FD and everyday sums, worked out on your device.",
+    "about": "PaisaPatang is a set of 32 calculators for Indian money questions: old versus new tax regime, take-home salary, EMI and prepayment, SIP and lumpsum returns, FD, PPF and more. Figures are calculated on the device rather than sent to a server, shared links carry the inputs, and reference data shows when it was last checked.",
+    "highlights": [
+      "Tax, salary, loans, investing, savings, planning and everyday categories",
+      "Calculations run in the browser with no sign-up",
+      "Shareable links that carry the inputs",
+      "Reference data with a visible last-checked date"
+    ],
+    "tags": ["Calculators", "Income tax", "Investing", "Personal finance"],
+    "url": "https://paisapatang.netlify.app/",
+    "mark": "PP",
+    "theme": {
+      "bg": "#0d1a17", "panel": "#14261f", "ink": "#eff7f3", "muted": "#a9bdb3",
+      "accent": "#f2c14e", "onAccent": "#2a2000", "line": "#2a4136",
+      "glow": "#2f7a5f", "art": "#173629"
+    },
+    "shots": [
+      { "name": "home", "path": "/", "alt": "PaisaPatang home page: money, made clear" },
+      { "name": "tax", "path": "/tax/", "alt": "PaisaPatang income tax calculator" },
+      { "name": "sip", "path": "/sip/", "alt": "PaisaPatang SIP calculator" }
+    ],
+    "images": [],
     "published": true
   },
   {
