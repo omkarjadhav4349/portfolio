@@ -147,8 +147,8 @@ footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:1.5rem 0;color
   box-shadow:0 1.5rem 4rem #08060d99;
 }
 .hero-project img,.case-shots img {display:block;width:100%;height:auto;border-radius:.55rem}
-.work-header {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.4rem}
-.dot-link {
+.work-header {display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1.4rem}
+.dot-trigger {
   display:inline-flex;
   align-items:center;
   min-height:44px;
@@ -204,7 +204,7 @@ footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:1.5rem 0;color
   .featured-case .button {max-width:100%}
 }
 @media(prefers-reduced-motion:no-preference) {
-  .dot-link:is(:hover,:focus-visible) .dot-mascot i {transform:scaleY(.65)}
+  .dot-trigger:is(:hover,:focus-visible) .dot-mascot i {transform:scaleY(.65)}
 }
 
 .about-intro .hero-portrait-wrap {
@@ -251,9 +251,27 @@ footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:1.5rem 0;color
   .dot-mascot { transition: transform .25s ease; }
   .dot-mascot i { transition: transform .25s ease; }
   .dot-mascot[data-asleep] i { transform: scaleY(.15); }
-  .dot-link:focus-visible .dot-mascot,
-  .dot-link:active .dot-mascot { transform: translateY(-3px) rotate(-8deg); }
+  .dot-trigger:focus-visible .dot-mascot,
+  .dot-trigger:active .dot-mascot { transform: translateY(-3px) rotate(-8deg); }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .dot-link:hover .dot-mascot { transform: translateY(-3px) rotate(-8deg); }
+  .dot-trigger:hover .dot-mascot { transform: translateY(-3px) rotate(-8deg); }
 }
+
+.dot-guide { min-width: 0; max-width: 100%; }
+.dot-trigger { list-style: none; cursor: pointer; }
+.dot-trigger::-webkit-details-marker { display: none; }
+.dot-trigger:hover { color: var(--accent); }
+.dot-trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.dot-chevron { flex: none; }
+.dot-guide[open] .dot-chevron { transform: rotate(180deg); }
+.dot-panel {
+  margin-top: .6rem;
+  padding: .75rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+  background: var(--panel);
+}
+.dot-panel p { margin: 0 0 .35rem; }
+.dot-panel ul { margin: 0; padding: 0; list-style: none; }
+.dot-panel a { display: inline-flex; align-items: center; min-height: 44px; }

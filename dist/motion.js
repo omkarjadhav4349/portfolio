@@ -61,7 +61,14 @@ if (dot && Element.prototype.animate) {
   for (const event of ['pointermove', 'pointerdown', 'keydown', 'scroll']) {
     window.addEventListener(event, resetSleep, { passive: true });
   }
-  dot.closest('a').addEventListener('click', wake);
+  const guide = dot.closest('details');
+  guide.addEventListener('toggle', () => {
+    if (guide.open) wake();
+  });
+  guide.querySelector('.dot-panel').addEventListener('click', event => {
+    if (!event.target.closest('a')) return;
+    guide.open = false;
+  });
   motion.addEventListener('change', resetSleep);
   resetSleep();
 }

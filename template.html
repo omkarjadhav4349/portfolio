@@ -32,10 +32,21 @@
 <section id="work" aria-labelledby="work-title">
   <div class="work-header">
     <h2 id="work-title">Featured work</h2>
-    <a class="dot-link" href="#live-projects">
-      <span class="dot-mascot" aria-hidden="true"><i></i><i></i></span>
-      <span>Explore projects <span aria-hidden="true">↓</span></span>
-    </a>
+    <details class="dot-guide">
+      <summary class="dot-trigger">
+        <span class="dot-mascot" aria-hidden="true"><i></i><i></i></span>
+        <span>Explore with Dot</span>
+        <svg class="dot-chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </summary>
+      <div class="dot-panel">
+        <p>Hi, I’m Dot. Where would you like to start?</p>
+        <ul>
+          <li><a href="#live-projects">Browse live projects</a></li>
+          <li><a href="#skills">See technical skills</a></li>
+          <li><a href="#contact">Get in touch</a></li>
+        </ul>
+      </div>
+    </details>
   </div>
   {{featured}}
   <div id="live-projects" class="chapter">
