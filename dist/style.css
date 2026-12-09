@@ -127,3 +127,50 @@ footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:1.5rem 0;color
 @keyframes drift-alt{from{transform:scale(1) translate(0,0)}to{transform:scale(1.07) translate(-1.2%,-.8%)}}
 @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @media(max-width:600px){.slides,.gallery-empty{aspect-ratio:4/3}}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(9rem, 22vw, 17rem);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+.hero-intro h1 { font-size: clamp(2.3rem, 6.2vw, 5.5rem); }
+.hero-portrait-wrap { justify-self: start; width: 100%; }
+.hero-portrait {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: .35rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel);
+  cursor: pointer;
+}
+.hero-portrait:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 32%;
+  border-radius: 50%;
+}
+.hero-portrait-badge {
+  position: absolute;
+  right: 0;
+  bottom: 4%;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--bg);
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent, #202514);
+  pointer-events: none;
+}
+@media (max-width: 680px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero-portrait-wrap { width: min(52vw, 11rem); }
+}
