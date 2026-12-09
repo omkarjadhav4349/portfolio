@@ -40,7 +40,16 @@
       { "name": "photo-resizer", "path": "/photo-resizer", "alt": "JugaadDocs photo and signature resizer" },
       { "name": "form-file-checker", "path": "/form-file-checker", "alt": "JugaadDocs form file checker" }
     ],
-    "images": [],
+    "featured": {
+      "problem": "An application form can ask for a photo with exact dimensions and a file-size limit. Getting both right takes more than a generic resize.",
+      "approach": "I built a browser workflow to resize the photo and check it against the form requirements. The file stays on the device throughout.",
+      "captions": ["Resize a photo to fit the form’s limits", "Check the file before applying"]
+    },
+    "images": [
+      { "src": "img/jugaaddocs/home.webp", "alt": "JugaadDocs homepage showing its photo, PDF and application tools", "width": 1040, "height": 602 },
+      { "src": "img/jugaaddocs/photo-resizer.webp", "alt": "JugaadDocs photo resizer with dimension and file-size controls", "width": 960, "height": 555 },
+      { "src": "img/jugaaddocs/form-file-checker.webp", "alt": "JugaadDocs form file checker showing file requirements and verification controls", "width": 960, "height": 555 }
+    ],
     "published": true
   },
   {

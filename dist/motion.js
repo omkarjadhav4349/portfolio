@@ -27,6 +27,45 @@ if (!motion.matches && 'IntersectionObserver' in window && Element.prototype.ani
   });
 }
 
+const dot = document.querySelector('.dot-mascot');
+if (dot && Element.prototype.animate) {
+  let sleepTimer;
+  let wakeAnimation;
+  const wake = () => {
+    if (motion.matches) return;
+    wakeAnimation?.cancel();
+    wakeAnimation = dot.animate(
+      [{ translate: '0 0' }, { translate: '0 -5px' }, { translate: '0 0' }],
+      { duration: 540, easing: 'ease-in-out' }
+    );
+  };
+  const resetSleep = () => {
+    clearTimeout(sleepTimer);
+    const wasAsleep = dot.hasAttribute('data-asleep');
+    dot.removeAttribute('data-asleep');
+    if (motion.matches) {
+      wakeAnimation?.cancel();
+      return;
+    }
+    if (wasAsleep) wake();
+    sleepTimer = setTimeout(() => { dot.setAttribute('data-asleep', ''); }, 30000);
+  };
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      wake();
+    }, { threshold: .7 });
+    observer.observe(dot);
+  }
+  for (const event of ['pointermove', 'pointerdown', 'keydown', 'scroll']) {
+    window.addEventListener(event, resetSleep, { passive: true });
+  }
+  dot.closest('a').addEventListener('click', wake);
+  motion.addEventListener('change', resetSleep);
+  resetSleep();
+}
+
 const portrait = document.querySelector('.hero-portrait');
 if (portrait && Element.prototype.animate) {
   const photo = portrait.querySelector('img');

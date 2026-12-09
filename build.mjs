@@ -93,7 +93,7 @@ const renderCard = project => {
 };
 
 const cards = section => projects
-  .filter(project => project.published && (project.section ?? 'live') === section)
+  .filter(project => project.published && (project.section ?? 'live') === section && project !== featuredProject)
   .map(renderCard)
   .join('\n');
 
@@ -190,7 +190,46 @@ const skillGroups = Object.entries(skills).map(([group, entries]) =>
   `<article><h3>${escape(group)}</h3><ul class="skills">${entries.map(skill => `<li>${escape(skill)}</li>`).join('')}</ul></article>`
 ).join('\n');
 
-const html = template
+const featuredProject = liveProjects.find(project => project.featured);
+const featuredImages = featuredProject ? images(featuredProject) : [];
+const [heroImage, ...caseImages] = featuredImages;
+const renderShot = ({ src, alt, width, height }, loading) =>
+  `<img src="${escape(src)}" alt="${escape(alt)}" width="${width}" height="${height}" loading="${loading}" decoding="async"${loading === 'eager' ? ' fetchpriority="high"' : ''}>`;
+
+const renderFeatured = project => {
+  const { name, featured, theme } = project;
+  const workUrl = `projects/${slugOf(project)}/`;
+  return `<article class="featured-case" style="${cssVars(theme, name)}">
+    <div class="case-copy">
+      <h3>${escape(name)}</h3>
+      <p class="case-tagline">${escape(project.tagline)}</p>
+      <dl>
+        <div><dt>The problem</dt><dd>${escape(featured.problem)}</dd></div>
+        <div><dt>What I built</dt><dd>${escape(featured.approach)}</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="button" href="${escape(workUrl)}">Read the case study</a>
+        <a class="button ghost" href="${escape(httpsUrl(project.url, name))}">Visit ${escape(name)}</a>
+      </div>
+    </div>
+    <div class="case-shots">
+      ${caseImages.map((image, index) => `<figure>${renderShot(image, 'lazy')}
+        <figcaption>${escape(featured.captions[index] ?? image.alt)}</figcaption>
+      </figure>`).join('')}
+    </div>
+  </article>`;
+};
+
+const html = fill(template, {
+  canonical: escape(SITE_URL),
+  socialImage: heroImage
+    ? `<meta property="og:image" content="${escape(absolute(heroImage.src))}">\n<meta name="twitter:card" content="summary_large_image">`
+    : '<meta name="twitter:card" content="summary">',
+  heroMedia: heroImage
+    ? `<a class="hero-project" href="#work" aria-label="See ${escape(featuredProject.name)} featured work">${renderShot(heroImage, 'eager')}</a>`
+    : '',
+  featured: featuredProject ? renderFeatured(featuredProject) : ''
+})
   .replace('<!--PROJECTS-->', () => cards('live'))
   .replace('<!--OTHER-PROJECTS-->', () => cards('other'))
   .replace('<!--SKILLS-->', () => skillGroups);
