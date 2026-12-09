@@ -11,11 +11,14 @@
 <meta property="og:description" content="Explore live products by Omkar Jadhav, a frontend engineer in Pune.">
 <meta property="og:url" content="{{canonical}}">
 {{socialImage}}
+{{structuredData}}
 <meta name="theme-color" content="#171916">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header><div class="wrap nav"><a class="wordmark" href="#home">Omkar<span>.</span></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+<body class="portfolio-home">
+<header><div class="wrap nav"><a class="wordmark" href="#home">Omkar<span>.</span></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button class="appearance-toggle" type="button" aria-label="Light theme" aria-pressed="false" hidden>
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></nav></div></header>
 <main id="home" class="wrap">
 <section class="hero hero-with-work" aria-labelledby="hero-title">
   <div class="hero-copy">
@@ -84,5 +87,6 @@
 <section id="contact" class="detail" aria-labelledby="contact-title"><h2 id="contact-title">Get in touch</h2><div><p>Have a frontend role or project in mind?</p><a class="email" href="mailto:omprime4349@gmail.com">omprime4349@gmail.com</a><div class="social"><a href="https://www.linkedin.com/in/omkar-jadhav-36865b150/">LinkedIn</a><a href="https://github.com/omkarjadhav4349">GitHub</a></div></div></section>
 </main>
 <footer class="wrap">Omkar Jadhav · Frontend Engineer</footer>
+<script src="theme.js" defer></script>
 <script src="motion.js" defer></script>
 </body></html>

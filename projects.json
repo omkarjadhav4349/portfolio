@@ -13,44 +13,99 @@
       "Verified exam notices with source links and file limits",
       "Offline-ready photo resizer, QR code generator and age calculator"
     ],
-    "tags": ["Privacy-first", "PDF tools", "Image processing", "Offline tools"],
+    "tags": [
+      "Privacy-first",
+      "PDF tools",
+      "Image processing",
+      "Offline tools"
+    ],
     "url": "https://jugaaddocs.xyz/",
     "founderUrl": "https://jugaaddocs.xyz/founder",
     "mark": "JD",
     "tone": "violet",
     "theme": {
-      "bg": "#11101f", "panel": "#1b1932", "ink": "#f3f2ff", "muted": "#bdbad9",
-      "accent": "#9a94ff", "onAccent": "#14122b", "line": "#34315a",
-      "glow": "#635bff", "art": "#221f45"
+      "bg": "#11101f",
+      "panel": "#1b1932",
+      "ink": "#f3f2ff",
+      "muted": "#bdbad9",
+      "accent": "#9a94ff",
+      "onAccent": "#14122b",
+      "line": "#34315a",
+      "glow": "#635bff",
+      "art": "#221f45"
     },
     "themes": {
       "naruto": {
-        "bg": "#17110a", "panel": "#241a0f", "ink": "#fff3e2", "muted": "#d3bfa5",
-        "accent": "#ff9a2e", "onAccent": "#2a1500", "line": "#4a3620",
-        "glow": "#e0701a", "art": "#33220f"
+        "bg": "#17110a",
+        "panel": "#241a0f",
+        "ink": "#fff3e2",
+        "muted": "#d3bfa5",
+        "accent": "#ff9a2e",
+        "onAccent": "#2a1500",
+        "line": "#4a3620",
+        "glow": "#e0701a",
+        "art": "#33220f"
       },
       "one-piece": {
-        "bg": "#0a1626", "panel": "#11233b", "ink": "#eef5ff", "muted": "#aebfd6",
-        "accent": "#ffcf4a", "onAccent": "#2b1f00", "line": "#25405f",
-        "glow": "#d8343c", "art": "#12304f"
+        "bg": "#0a1626",
+        "panel": "#11233b",
+        "ink": "#eef5ff",
+        "muted": "#aebfd6",
+        "accent": "#ffcf4a",
+        "onAccent": "#2b1f00",
+        "line": "#25405f",
+        "glow": "#d8343c",
+        "art": "#12304f"
       }
     },
     "shots": [
-      { "name": "home", "path": "/", "alt": "JugaadDocs home page with private photo and PDF tools" },
-      { "name": "photo-resizer", "path": "/photo-resizer", "alt": "JugaadDocs photo and signature resizer" },
-      { "name": "form-file-checker", "path": "/form-file-checker", "alt": "JugaadDocs form file checker" }
+      {
+        "name": "home",
+        "path": "/",
+        "alt": "JugaadDocs home page with private photo and PDF tools"
+      },
+      {
+        "name": "photo-resizer",
+        "path": "/photo-resizer",
+        "alt": "JugaadDocs photo and signature resizer"
+      },
+      {
+        "name": "form-file-checker",
+        "path": "/form-file-checker",
+        "alt": "JugaadDocs form file checker"
+      }
     ],
     "featured": {
       "problem": "An application form can ask for a photo with exact dimensions and a file-size limit. Getting both right takes more than a generic resize.",
       "approach": "I built a browser workflow to resize the photo and check it against the form requirements. The file stays on the device throughout.",
-      "captions": ["Resize a photo to fit the form’s limits", "Check the file before applying"]
+      "captions": [
+        "Resize a photo to fit the form’s limits",
+        "Check the file before applying"
+      ]
     },
     "images": [
-      { "src": "img/jugaaddocs/home.webp", "alt": "JugaadDocs homepage showing its photo, PDF and application tools", "width": 1040, "height": 602 },
-      { "src": "img/jugaaddocs/photo-resizer.webp", "alt": "JugaadDocs photo resizer with dimension and file-size controls", "width": 960, "height": 555 },
-      { "src": "img/jugaaddocs/form-file-checker.webp", "alt": "JugaadDocs form file checker showing file requirements and verification controls", "width": 960, "height": 555 }
+      {
+        "src": "img/jugaaddocs/home.webp",
+        "alt": "JugaadDocs homepage showing its photo, PDF and application tools",
+        "width": 1040,
+        "height": 602,
+        "smallSrc": "img/jugaaddocs/home-480.webp"
+      },
+      {
+        "src": "img/jugaaddocs/photo-resizer.webp",
+        "alt": "JugaadDocs photo resizer with dimension and file-size controls",
+        "width": 960,
+        "height": 555
+      },
+      {
+        "src": "img/jugaaddocs/form-file-checker.webp",
+        "alt": "JugaadDocs form file checker showing file requirements and verification controls",
+        "width": 960,
+        "height": 555
+      }
     ],
-    "published": true
+    "published": true,
+    "icon": "file"
   },
   {
     "id": "cardcost",
@@ -66,23 +121,63 @@
       "Eleven calculators, including transaction cost, forex, EMI and rewards",
       "Credit card and bank news feed"
     ],
-    "tags": ["Credit cards", "Calculators", "Comparison", "India"],
+    "tags": [
+      "Credit cards",
+      "Calculators",
+      "Comparison",
+      "India"
+    ],
     "url": "https://cardcost.in/",
     "founderUrl": "https://cardcost.in/founder",
     "mark": "CC",
     "tone": "green",
     "theme": {
-      "bg": "#080a09", "panel": "#111714", "ink": "#edf5ef", "muted": "#a6b5ab",
-      "accent": "#4ade80", "onAccent": "#04200f", "line": "#202b25",
-      "glow": "#1f7a45", "art": "#0f1d15"
+      "bg": "#080a09",
+      "panel": "#111714",
+      "ink": "#edf5ef",
+      "muted": "#a6b5ab",
+      "accent": "#4ade80",
+      "onAccent": "#04200f",
+      "line": "#202b25",
+      "glow": "#1f7a45",
+      "art": "#0f1d15"
     },
     "shots": [
-      { "name": "home", "path": "/", "alt": "CardCost home page: every swipe has a cost" },
-      { "name": "compare", "path": "/compare-cards", "alt": "CardCost side-by-side card comparison" },
-      { "name": "transaction-cost", "path": "/transaction-cost-calculator", "alt": "CardCost transaction cost calculator" }
+      {
+        "name": "home",
+        "path": "/",
+        "alt": "CardCost home page: every swipe has a cost"
+      },
+      {
+        "name": "compare",
+        "path": "/compare-cards",
+        "alt": "CardCost side-by-side card comparison"
+      },
+      {
+        "name": "transaction-cost",
+        "path": "/transaction-cost-calculator",
+        "alt": "CardCost transaction cost calculator"
+      }
     ],
-    "images": [],
-    "published": true
+    "images": [
+      {
+        "src": "img/cardcost/compare-cards.webp",
+        "alt": "CASHBACK SBI Card and IndiGo SBI Card compared side by side",
+        "width": 1040,
+        "height": 714,
+        "caption": "Side-by-side card comparison with example cards",
+        "smallSrc": "img/cardcost/compare-cards-480.webp"
+      },
+      {
+        "src": "img/cardcost/transaction-calculator.webp",
+        "alt": "CardCost transaction calculator showing fee, GST and reward inputs",
+        "width": 1040,
+        "height": 714,
+        "caption": "Transaction cost calculator"
+      }
+    ],
+    "published": true,
+    "icon": "card"
   },
   {
     "id": "bharatdesk",
@@ -98,21 +193,61 @@
       "Official apply links; independent of any government website",
       "No login and nothing stored on the device"
     ],
-    "tags": ["Government schemes", "Scholarships", "Exams", "Open data"],
+    "tags": [
+      "Government schemes",
+      "Scholarships",
+      "Exams",
+      "Open data"
+    ],
     "url": "https://bharatdesk.omprime4349.workers.dev/",
     "mark": "BD",
     "theme": {
-      "bg": "#0c1424", "panel": "#14213d", "ink": "#f2f5fb", "muted": "#aab6cd",
-      "accent": "#fca311", "onAccent": "#2a1a00", "line": "#2a3a5e",
-      "glow": "#2c4a8a", "art": "#172a4f"
+      "bg": "#0c1424",
+      "panel": "#14213d",
+      "ink": "#f2f5fb",
+      "muted": "#aab6cd",
+      "accent": "#fca311",
+      "onAccent": "#2a1a00",
+      "line": "#2a3a5e",
+      "glow": "#2c4a8a",
+      "art": "#172a4f"
     },
     "shots": [
-      { "name": "home", "path": "/", "alt": "BharatDesk home page listing schemes, scholarships and exams" },
-      { "name": "eligibility", "path": "/eligibility", "alt": "BharatDesk eligibility checker" },
-      { "name": "schemes", "path": "/schemes", "alt": "BharatDesk government schemes directory" }
+      {
+        "name": "home",
+        "path": "/",
+        "alt": "BharatDesk home page listing schemes, scholarships and exams"
+      },
+      {
+        "name": "eligibility",
+        "path": "/eligibility",
+        "alt": "BharatDesk eligibility checker"
+      },
+      {
+        "name": "schemes",
+        "path": "/schemes",
+        "alt": "BharatDesk government schemes directory"
+      }
     ],
-    "images": [],
-    "published": true
+    "images": [
+      {
+        "src": "img/bharatdesk/scheme-discovery.webp",
+        "alt": "BharatDesk homepage with government scheme categories and search",
+        "width": 1040,
+        "height": 714,
+        "caption": "Discover schemes, scholarships and exams",
+        "smallSrc": "img/bharatdesk/scheme-discovery-480.webp"
+      },
+      {
+        "src": "img/bharatdesk/eligibility-checker.webp",
+        "alt": "BharatDesk eligibility checker with state and profile fields",
+        "width": 1040,
+        "height": 714,
+        "caption": "Eligibility checker"
+      }
+    ],
+    "published": true,
+    "icon": "landmark"
   },
   {
     "id": "paisapatang",
@@ -128,22 +263,62 @@
       "Shareable links that carry the inputs",
       "Reference data with a visible last-checked date"
     ],
-    "tags": ["Calculators", "Income tax", "Investing", "Personal finance"],
+    "tags": [
+      "Calculators",
+      "Income tax",
+      "Investing",
+      "Personal finance"
+    ],
     "url": "https://paisapatang.omprime4349.workers.dev/",
     "founderUrl": "https://paisapatang.omprime4349.workers.dev/founder/",
     "mark": "PP",
     "theme": {
-      "bg": "#0d1a17", "panel": "#14261f", "ink": "#eff7f3", "muted": "#a9bdb3",
-      "accent": "#f2c14e", "onAccent": "#2a2000", "line": "#2a4136",
-      "glow": "#2f7a5f", "art": "#173629"
+      "bg": "#0d1a17",
+      "panel": "#14261f",
+      "ink": "#eff7f3",
+      "muted": "#a9bdb3",
+      "accent": "#f2c14e",
+      "onAccent": "#2a2000",
+      "line": "#2a4136",
+      "glow": "#2f7a5f",
+      "art": "#173629"
     },
     "shots": [
-      { "name": "home", "path": "/", "alt": "PaisaPatang home page: money, made clear" },
-      { "name": "tax", "path": "/tax/", "alt": "PaisaPatang income tax calculator" },
-      { "name": "sip", "path": "/sip/", "alt": "PaisaPatang SIP calculator" }
+      {
+        "name": "home",
+        "path": "/",
+        "alt": "PaisaPatang home page: money, made clear"
+      },
+      {
+        "name": "tax",
+        "path": "/tax/",
+        "alt": "PaisaPatang income tax calculator"
+      },
+      {
+        "name": "sip",
+        "path": "/sip/",
+        "alt": "PaisaPatang SIP calculator"
+      }
     ],
-    "images": [],
-    "published": true
+    "images": [
+      {
+        "src": "img/paisapatang/tax-comparison.webp",
+        "alt": "PaisaPatang income tax calculator comparing old and new tax regimes",
+        "width": 1040,
+        "height": 714,
+        "caption": "Compare tax regimes with sample inputs",
+        "smallSrc": "img/paisapatang/tax-comparison-480.webp"
+      },
+      {
+        "src": "img/paisapatang/sip-projection.webp",
+        "alt": "PaisaPatang SIP calculator showing a projected growth chart",
+        "width": 1040,
+        "height": 714,
+        "caption": "Explore a sample SIP projection"
+      }
+    ],
+    "published": true,
+    "icon": "calculator"
   },
   {
     "name": "Expense Tracker",
@@ -152,7 +327,42 @@
     "mark": "ET",
     "tone": "green",
     "published": true,
-    "section": "other"
+    "section": "other",
+    "icon": "phone",
+    "slug": "expense-tracker",
+    "sourceUrl": "https://github.com/omkarjadhav4349/expense-tracker",
+    "tagline": "Record expenses and review monthly spending.",
+    "about": "The React Native app records expenses and income, groups them into monthly summaries, and supports report exports. A Gemini-powered assistant sits alongside local rules.",
+    "tags": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Gemini"
+    ],
+    "highlights": [
+      "Record a transaction",
+      "Review monthly spending",
+      "Export a report"
+    ],
+    "theme": {
+      "bg": "#18191b",
+      "panel": "#23252a",
+      "ink": "#f7f6f3",
+      "muted": "#c9c8cf",
+      "accent": "#65dbc3",
+      "onAccent": "#151619",
+      "line": "#4a4c55",
+      "art": "#30323a"
+    },
+    "images": [
+      {
+        "src": "img/expense-tracker/workflow.svg",
+        "alt": "Expense Tracker workflow: Record a transaction, Review monthly spending, Export a report",
+        "width": 960,
+        "height": 540,
+        "caption": "Workflow diagram"
+      }
+    ]
   },
   {
     "name": "RAG React App",
@@ -161,6 +371,41 @@
     "mark": "AI",
     "tone": "violet",
     "published": true,
-    "section": "other"
+    "section": "other",
+    "icon": "messages",
+    "slug": "rag-react-app",
+    "sourceUrl": "https://github.com/omkarjadhav4349/RAGReactApp",
+    "tagline": "Ask questions about an uploaded PDF.",
+    "about": "The React app sends PDF questions through an Express backend. Pinecone retrieves relevant passages, and Gemini uses those passages to generate a grounded answer.",
+    "tags": [
+      "React",
+      "Express",
+      "Pinecone",
+      "Gemini"
+    ],
+    "highlights": [
+      "Upload a PDF",
+      "Retrieve relevant passages",
+      "Answer with Gemini"
+    ],
+    "theme": {
+      "bg": "#18191b",
+      "panel": "#23252a",
+      "ink": "#f7f6f3",
+      "muted": "#c9c8cf",
+      "accent": "#dba7f3",
+      "onAccent": "#151619",
+      "line": "#4a4c55",
+      "art": "#30323a"
+    },
+    "images": [
+      {
+        "src": "img/rag-react-app/workflow.svg",
+        "alt": "RAG React App workflow: Upload a PDF, Retrieve relevant passages, Answer with Gemini",
+        "width": 960,
+        "height": 540,
+        "caption": "Workflow diagram"
+      }
+    ]
   }
 ]
